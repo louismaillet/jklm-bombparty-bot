@@ -7,8 +7,8 @@
 // @match        *://*.jklm.fun/games/bombparty/*
 // @match        *://*.jklm.fun/games/bombparty?*
 // @homepageURL  https://github.com/louismaillet/jklm-bombparty-bot
-// @downloadURL  https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/scripts/bombparty-socket.user.js
-// @updateURL    https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/scripts/bombparty-socket.user.js
+// @downloadURL  https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/bombparty-socket.user.js
+// @updateURL    https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/bombparty-socket.user.js
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==

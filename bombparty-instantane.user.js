@@ -7,8 +7,8 @@
 // @match        *://*.jklm.fun/games/bombparty/*
 // @match        *://*.jklm.fun/games/bombparty?*
 // @homepageURL  https://github.com/louismaillet/jklm-bombparty-bot
-// @downloadURL  https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/scripts/bombparty-instantane.user.js
-// @updateURL    https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/scripts/bombparty-instantane.user.js
+// @downloadURL  https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/bombparty-instantane.user.js
+// @updateURL    https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/bombparty-instantane.user.js
 // @grant        GM_xmlhttpRequest
 // @connect      cdn.jsdelivr.net
 // @run-at       document-idle
