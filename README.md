@@ -1,26 +1,26 @@
-[Français](README.md) · [English](README.en.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md)
+[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md)
 
 # jklm-bombparty-bot
 
-Bot pour **Bomb Party** sur [jklm.fun](https://jklm.fun) : il lit la syllabe et écrit un mot à ta place.
+Bot for **Bomb Party** on [jklm.fun](https://jklm.fun): it reads the syllable and types a word for you.
 
 ## Installation
 
-1. Installe l'extension [Tampermonkey](https://www.tampermonkey.net/).
-2. Chrome / Brave / Edge : va dans `chrome://extensions` (ou `brave://extensions`), active le **Mode développeur**, puis dans **Détails** de Tampermonkey active **Autoriser les scripts utilisateur**. Redémarre le navigateur.
-3. Clique sur **un seul** des liens ci-dessous et accepte l'installation dans Tampermonkey.
-4. Va sur jklm.fun, rejoins une partie Bomb Party : un encadré vert `[Bot]` apparaît en bas à gauche.
+1. Install the [Tampermonkey](https://www.tampermonkey.net/) extension.
+2. Chrome / Brave / Edge: open `chrome://extensions` (or `brave://extensions`), turn on **Developer mode**, then in Tampermonkey's **Details** turn on **Allow user scripts**. Restart the browser.
+3. Click **one** of the links below and accept the install in Tampermonkey.
+4. Go to jklm.fun and join a Bomb Party game: a green `[Bot]` box appears at the bottom left.
 
-## Les scripts
+## Scripts
 
 | Description | |
 |---|---|
-| **Classique** (conseillé) : tape le mot lettre par lettre avec un délai, détecte la langue du salon, tu peux écrire dans le chat | [Installer](https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/bombparty-classique.user.js) |
-| **Socket** : répond instantanément en passant par la connexion du jeu (français) | [Installer](https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/bombparty-socket.user.js) |
-| **Instantané** : écrit le mot d'un coup, sans délai (français) | [Installer](https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/bombparty-instantane.user.js) |
+| **Classic** (recommended): types the word letter by letter with a delay, detects the room language, lets you use the chat | [Install](https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/bombparty-classique.user.js) |
+| **Socket**: answers instantly through the game connection (French) | [Install](https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/bombparty-socket.user.js) |
+| **Instant**: writes the whole word at once, no delay (French) | [Install](https://raw.githubusercontent.com/louismaillet/jklm-bombparty-bot/main/bombparty-instantane.user.js) |
 
-## Utilisation
+## Usage
 
-`F2` met le bot en pause ou le relance.
+`F2` pauses or resumes the bot.
 
-> Utilise-le dans un salon privé, avec des joueurs qui le savent.
+> Use it in a private room, with players who know about it.
